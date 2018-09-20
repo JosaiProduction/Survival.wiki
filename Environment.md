@@ -1,0 +1,1 @@
+A description of the environment, its attributes and their effect on the figures in the game:
