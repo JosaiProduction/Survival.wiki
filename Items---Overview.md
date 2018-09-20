@@ -1,0 +1,1 @@
+An overview about the items that can be found/aquired in the game and their attributes:
