@@ -1,0 +1,1 @@
+Information about the attributes, skills and abilities the figures in "Survival" have:
